@@ -14,7 +14,7 @@ The goal of this project is to analyze car insurance data to understand what fac
 ### Research Questions
 
 1. Do younger drivers tend to have higher insurance costs?
-2. Does having more past accidents lead to higher insurance costs?
+2. How does YPC relate to insurance costs?
 3. What factors appear to have the biggest impact on insurance premiums?
 
 By answering these questions, I hope to better understand how insurance companies evaluate risk.
